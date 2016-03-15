@@ -15,6 +15,39 @@ Diese Beispieledition ist gegliedert in fünf Bereiche. Nach einer Erläuterung 
 
 ## 1.1 Einstieg in die Edition (Grundstruktur) [Anlage mit Verweisen, wie die Ergebnisse zu erreichen sind und umgekehrt]
 Grundfunktion (Ansichten, Anspringen von Takten, Parallelisierung der Quellen, Einzelanmerkungen)
+
+Rechts immer das Menu zu finden
+
+Unten links
+Visualisierung anpassen:
+- Im Raster anordnen, Übereinander anordnen, nebeneinander anordnen
+Sämtliche geöffneten Fenster können hier gemäß Ihrer Anzeigeanforderungen sortiert werden
+
+- Taktzahlen einblenden
+Liegt eine vertaktete Quelle vor, können hier die Taktzahlen eingeblendet werden
+
+- Anmerkungen einblenden
+
+- Konkordanzen anzeigen
+Über diesen Button können vorliegende Konkordanzen zwischen den Quellen direkt angezeigt werden.
+
+daneben: Tabs der geöffneten Quellen/Fenster
+
+Unten rechts
+- Einstellungen
+- Hilfe
+
+Quellenfenster
+oben:
+- Ansicht: Metadaten, Faksimile, XML-Ansicht
+- Darstellung: Taktzählung ein-/ausblenden, Ansicht auf Desktopgröße anpassen, Ebenen[??]
+- Anmerkungen: Ein-/Ausblenden (können auch nach Kategorien sortiert eingeblendet werden)
+- Gehe zu: Direkt einen Takt in der Quelle anspringen
+
+unten:
+- Zoom
+- Blättern
+
 ## 1.2 erweiterte Funktionen
 Rendering
 farbliche Hervorhebungen mit Faksimiles
