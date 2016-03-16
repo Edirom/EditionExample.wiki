@@ -11,6 +11,7 @@ Dank an LLB für Faksimiles und ev. an Edition etc.
 
 1. Seite Edition
 - Menu mit kurzem Text
+
 Diese Beispieledition ist gegliedert in fünf Bereiche. Nach einer Erläuterung der Grundstruktur folgt die Darstellung der erweiterten Funktionen. Bei den Beispieldaten finden Sie die einzelnen Schritte zur Anlage einer Edition. Die Punkte vier und fünf beschreiben die Voraussetzungen für den Beginn der Edition: Wie müssen die Daten aufbereitet sein und welches ist der technische Rahmen.
 
 
