@@ -1,15 +1,17 @@
 # 1. Release
 Startseite: Einstieg in die edirom-online mit Hilfe eines kurzen Textes, Button Start
+
 Im Aufbau
+
 Beispieledition edirom-online
 Die edirom Software ist ein Werkzeug zur Erstellung digitaler Musikeditionen, das permanent weiter entwickelt wird und seit ??? online zur Verfügung steht. Deshalb wird sich auch diese Beispieledition weiterentwickeln.
 Mit Hilfe dieser Beispieledition demonstrieren wir einerseits die Funktionalitäten von edirom-online und andererseits den Workflow zur Erstellung einer Edition. Die technischen Voraussetzungen für die Installation sind beschrieben unter Github [Link]. Selbstverständlich können einzelne Funktionen an die individuellen Notwendigkeiten angepasst werden. 
 Die Beispieledition hat das Ziel alle Möglichkeiten zu beschreiben, aber selbstverständlich werden nicht immer alle Funktionen für jede Edition benötigt.
 Zum Start der Beispieledition drücken Sie bitte auf den Button Start.
 
-Dank an LLB für Faksimiles und ev. an Edition etc.
+Dank: an LLB für Faksimiles und ev. an Edition etc.
 
-1. Seite Edition: Menu mit kurzem Text
+Erste Seite Edition: Menu mit kurzem Text
 
 Diese Beispieledition ist gegliedert in fünf Bereiche. Nach einer Erläuterung der Grundstruktur folgt die Darstellung der erweiterten Funktionen. Bei den Beispieldaten finden Sie die einzelnen Schritte zur Anlage einer Edition. Die Punkte vier und fünf beschreiben die Voraussetzungen für den Beginn der Edition: Wie müssen die Daten aufbereitet sein und welches ist der technische Rahmen.
 
